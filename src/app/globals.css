@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+html,
+body {
+  background-color: #000000;
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+@keyframes marquee-rtl {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee-rtl 25s linear infinite;
+  will-change: transform;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+/* Hover lift + red glow shadow for all cards/boxes */
+.card-hover {
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(220, 38, 38, 0.35);
+}
+
+/* Hover lift + shadow for location pills */
+.badge-hover {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.badge-hover:hover {
+  transform: translateY(-4px) scale(1.04);
+  box-shadow: 0 6px 18px rgba(220, 38, 38, 0.4);
+}
+
+/* Hover lift + shadow for all buttons */
+.btn-hover {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+}
+
+.btn-hover:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 10px 25px rgba(220, 38, 38, 0.5);
+}
+
+/* Hover scale + red glow behind transparent bike logos */
+.logo-hover {
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.logo-hover:hover {
+  transform: scale(1.25);
+  filter: drop-shadow(0 0 14px rgba(220, 38, 38, 0.85));
+}
+
+/* Matches the bike logo scale + red drop-shadow glow on navbar links */
+.nav-link-hover {
+  display: inline-block;
+  transition: transform 0.3s ease, filter 0.3s ease, color 0.3s ease;
+}
+
+.nav-link-hover:hover {
+  transform: translateY(-4px) scale(1.18);
+  filter: drop-shadow(0 0 10px rgba(220, 38, 38, 0.95))
+          drop-shadow(0 0 20px rgba(220, 38, 38, 0.75));
+}
+
+/* Smooth scrolling for the Up Arrow button */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Specific color glow animations for floating action buttons */
+.fab-btn {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.fab-btn:hover {
+  transform: translateY(-4px) scale(1.12);
+}
+
+.glow-whatsapp:hover {
+  box-shadow: 0 0 22px rgba(30, 255, 14, 0.9);
+}
+
+.glow-call:hover {
+  box-shadow: 0 0 22px rgba(59, 130, 246, 0.9);
+}
+
+.glow-instagram:hover {
+  box-shadow: 0 0 22px rgba(236, 72, 153, 0.9);
+}
+
+.glow-up:hover {
+  box-shadow: 0 0 22px rgba(220, 38, 38, 0.95);
+}
