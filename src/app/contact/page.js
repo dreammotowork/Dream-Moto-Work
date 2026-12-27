@@ -3,6 +3,7 @@ export default function Contact() {
     "https://maps.google.com/maps?q=12.9555775%2C77.5881294&z=17&hl=en";
   const mapEmbedUrl =
     "https://maps.google.com/maps?q=12.9555775,77.5881294&z=17&output=embed";
+  const instagramUrl = "https://www.instagram.com/dream_motor_027/";
 
   const bangaloreLocations = [
     "Basavanagudi",
@@ -98,7 +99,7 @@ export default function Contact() {
                   </p>
                   <a
                     href="tel:+919108222006"
-                    className="text-red-400 hover:text-red-300 font-bold text-base"
+                    className="text-red-400 hover:text-red-300 font-bold text-base inline-block mt-0.5"
                   >
                     +91 91082 22006
                   </a>
@@ -143,6 +144,24 @@ export default function Contact() {
                     Free pickup and drop available within a 20km radius of
                     Bangalore. If above 20km, fees will be charged.
                   </p>
+                </div>
+              </div>
+
+              {/* Instagram Row */}
+              <div className="flex gap-4">
+                <span className="text-red-500 text-2xl">📸</span>
+                <div>
+                  <h3 className="font-bold text-white text-lg tracking-wide">
+                    Follow Us on Instagram
+                  </h3>
+                  <a
+                    href={instagramUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-red-400 hover:text-red-300 font-semibold text-base inline-block mt-1 hover:underline underline-offset-4"
+                  >
+                    @dream_motor_027
+                  </a>
                 </div>
               </div>
 
