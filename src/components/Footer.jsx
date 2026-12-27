@@ -12,7 +12,7 @@ export default function Footer() {
           <p className="text-gray-500 text-[11px] sm:text-xs">
             Built by{" "}
             <a
-              href="https://www.linkedin.com/in/shuaib-ssa2698"
+              href="https://portfolio-shuaib-ahmed.vercel.app/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-gray-400 hover:text-red-500 transition font-medium underline-offset-2 hover:underline"
