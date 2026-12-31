@@ -6,7 +6,7 @@ export default function WhatsAppButton() {
   const [showTop, setShowTop] = useState(false);
 
   const phoneNumber = "+919108222006";
-  const instagramUrl = "https://www.instagram.com/dream_motor_027/";
+  const instagramUrl = "https://www.instagram.com/dream_moto_work/";
   const message = encodeURIComponent(
     "Hi Syeed, I would like to book a motorcycle service at DREAM MOTO WORK.\n\nName: \nBike Model: \nServices Required: \nPickup & Drop Location: "
   );

@@ -24,7 +24,7 @@ const jsonLd = {
     postalCode: "560027",
     addressCountry: "IN",
   },
-  sameAs: ["https://www.instagram.com/dream_motor_027/"],
+  sameAs: ["https://www.instagram.com/dream_moto_work/"],
 };
 
 export default function RootLayout({ children }) {

@@ -32,12 +32,12 @@ export default function Footer() {
           </a>
           <span className="text-gray-700">|</span>
           <a
-            href="https://www.instagram.com/dream_motor_027/"
+            href="https://www.instagram.com/dream_moto_work/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-gray-200 hover:text-red-500 transition font-semibold"
           >
-            📸 dream_motor_027
+            📸 dream_motor_work
           </a>
         </div>
       </div>

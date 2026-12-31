@@ -3,7 +3,7 @@ export default function Contact() {
     "https://maps.google.com/maps?q=12.9555775%2C77.5881294&z=17&hl=en";
   const mapEmbedUrl =
     "https://maps.google.com/maps?q=12.9555775,77.5881294&z=17&output=embed";
-  const instagramUrl = "https://www.instagram.com/dream_motor_027/";
+  const instagramUrl = "https://www.instagram.com/dream_moto_work/";
 
   const bangaloreLocations = [
     "Basavanagudi",
@@ -160,7 +160,7 @@ export default function Contact() {
                     rel="noopener noreferrer"
                     className="text-red-400 hover:text-red-300 font-semibold text-base inline-block mt-1 hover:underline underline-offset-4"
                   >
-                    @dream_motor_027
+                    @dream_motor_work
                   </a>
                 </div>
               </div>
